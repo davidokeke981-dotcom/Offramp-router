@@ -1,0 +1,58 @@
+[
+  {
+    "platform": "Busha",
+    "asset": "USDT",
+    "sellRate": 1375,
+    "url": "https://busha.co",
+    "updatedAt": "2026-07-24"
+  },
+  {
+    "platform": "Spenda",
+    "asset": "USDT",
+    "sellRate": 1372,
+    "url": "https://spenda.co",
+    "updatedAt": "2026-07-24"
+  },
+  {
+    "platform": "Breet",
+    "asset": "USDT",
+    "sellRate": 1370,
+    "url": "https://breet.xyz",
+    "updatedAt": "2026-07-24"
+  },
+  {
+    "platform": "Yellow Card",
+    "asset": "USDT",
+    "sellRate": 1368,
+    "url": "https://yellowcard.io",
+    "updatedAt": "2026-07-24"
+  },
+  {
+    "platform": "Cheda",
+    "asset": "USDT",
+    "sellRate": 1366,
+    "url": "https://cheda.co",
+    "updatedAt": "2026-07-24"
+  },
+  {
+    "platform": "Roqqu",
+    "asset": "USDT",
+    "sellRate": 1365,
+    "url": "https://roqqu.com",
+    "updatedAt": "2026-07-24"
+  },
+  {
+    "platform": "Bitmama",
+    "asset": "USDT",
+    "sellRate": 1360,
+    "url": "https://bitmama.io",
+    "updatedAt": "2026-07-24"
+  },
+  {
+    "platform": "Monica",
+    "asset": "USDT",
+    "sellRate": 1374,
+    "url": "https://monica.cash",
+    "updatedAt": "2026-07-24"
+  }
+]
